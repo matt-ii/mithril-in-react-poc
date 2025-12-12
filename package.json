@@ -1,0 +1,23 @@
+{
+  "name": "sausage-services",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:react": "npm run dev --workspace=react-app",
+    "dev:mithril": "npm run dev --workspace=mithril-app",
+    "build:all": "npm run build --workspaces",
+    "build:mithril": "npm run build --workspace=mithril-app",
+    "build:react": "npm run build --workspace=react-app"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
